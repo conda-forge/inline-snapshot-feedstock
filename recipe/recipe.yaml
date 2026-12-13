@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: inline-snapshot
-  version: "0.37.1"
+  version: "0.38.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/inline_snapshot-${{ version }}.tar.gz
-  sha256: 3d6100f967b5004d7969ca455abeeb1e86c24cded1aa3767a01537e4df1b75e0
+  sha256: 0bc97da311335762c6d32796244c989a7fa52a4ae243dba406a2b50138759586
 
 build:
   number: 0
